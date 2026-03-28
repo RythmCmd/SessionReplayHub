@@ -1,0 +1,6 @@
+{
+  "schemaType": "NERDLET",
+  "id": "session-replay-nerdlet",
+  "displayName": "Session Replay Hub",
+  "description": "Cross-account browser and mobile session replay viewer"
+}

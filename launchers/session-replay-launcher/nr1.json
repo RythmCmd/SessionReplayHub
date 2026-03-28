@@ -1,0 +1,7 @@
+{
+  "schemaType": "LAUNCHER",
+  "id": "session-replay-launcher",
+  "displayName": "Session Replay Hub",
+  "description": "Cross-account browser and mobile session replay viewer",
+  "rootNerdletId": "ed77ade6-0bda-4dfb-8067-7c54e8100993.session-replay-nerdlet"
+}

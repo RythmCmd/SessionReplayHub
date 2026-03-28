@@ -1,0 +1,6 @@
+{
+  "schemaType": "NERDPACK",
+  "id": "ed77ade6-0bda-4dfb-8067-7c54e8100993",
+  "displayName": "Session Replay Hub",
+  "description": "Cross-account browser and mobile session replay viewer with multi-account support, configurable columns, and inline session playback."
+}
